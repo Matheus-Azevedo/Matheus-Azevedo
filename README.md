@@ -12,6 +12,13 @@ Desde janeiro de 2026, **Inova-AF** (IFPB) — sistemas web de saúde pública (
 
 Também **NEORON** (desde out/2024) — produtos de inteligência artificial conversacional, com Vue.js, NestJS e Firebase.
 
+## Projetos
+
+- [workspace-agent](https://github.com/Matheus-Azevedo/workspace-agent) — editor de código com agentes de IA que roda no Linux
+- [cloud-agent](https://github.com/Matheus-Azevedo/cloud-agent) — app Android que comanda esses agentes pelo celular
+- [concurso-quest](https://github.com/Matheus-Azevedo/concurso-quest) — app Android para estudar para concursos sem internet
+- [catecismo-rea](https://github.com/Matheus-Azevedo/catecismo-rea) — leitor do Catecismo para web e Android, feito com Spec-Driven Development
+
 ## Antes
 
 - Squad Leader e desenvolvedor fullstack no **EscalaPRO** (Internato de Medicina, Fábrica de Software do UNIPÊ, nov/2023–set/2024) — início no mercado; React, Next.js e Spring Boot
@@ -21,6 +28,7 @@ Também **NEORON** (desde out/2024) — produtos de inteligência artificial con
 ## Formação
 
 - Pós-graduação em Engenharia de Software com IA generativa — em andamento
+- Curso [Spec Driven Development (SDD): Engenharia de Software com IA](https://www.udemy.com/certificate/UC-fdbaaf8f-53a7-4436-a118-65bdbba0a6c2/) — Udemy, 2026
 - Especialização em Desenvolvimento Web Full Stack — UNIPÊ, 2024
 - MBA em Gestão Empresarial — UNIPÊ (disciplinas concluídas, sem trabalho final)
 - Bacharelado em Ciência da Computação — UNIPÊ, 2015
