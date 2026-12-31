@@ -1,6 +1,6 @@
 # Olá, eu sou o Matheus Eduardo
 
-Sou bacharel em Ciência da Computação, com MBA em Gestão Empresarial e especialização em Desenvolvimento Web Full Stack. Cursando pós-graduação em Engenharia de Software com IA generativa.
+Sou bacharel em Ciência da Computação, com especialização em Desenvolvimento Web Full Stack. Cursando pós-graduação em Engenharia de Software com IA generativa.
 
 Engenheiro de software fullstack: orquestro agentes de IA generativa para especificar, implementar e entregar produtos.
 
@@ -22,7 +22,7 @@ Também **NEORON** (desde out/2024) — produtos de inteligência artificial con
 
 - Pós-graduação em Engenharia de Software com IA generativa — em andamento
 - Especialização em Desenvolvimento Web Full Stack — UNIPÊ, 2024
-- MBA em Gestão Empresarial — UNIPÊ, 2018
+- MBA em Gestão Empresarial — UNIPÊ (disciplinas concluídas, sem trabalho final)
 - Bacharelado em Ciência da Computação — UNIPÊ, 2015
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matheuseduardo.jp@gmail.com)
